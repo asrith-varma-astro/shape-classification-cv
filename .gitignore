@@ -1,0 +1,30 @@
+# Data
+data/5-shapes/
+data/4-shapes/
+*.png
+*.jpg
+*.jpeg
+
+# Saved models
+models/*.joblib
+models/*.h5
+models/*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+venv/
+
+# Google Drive paths
+*.dat
+
+# OS
+.DS_Store
